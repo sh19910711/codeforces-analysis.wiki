@@ -18,3 +18,7 @@
   - 2: 正解
 * Doc2Vec
   - 文 := ユーザーが過去に提出した解答のステータス
+
+#### :fish: 
+
+![screenshot from 2018-06-14 04-47-34](https://user-images.githubusercontent.com/1015222/41374485-3cca53fe-6f8e-11e8-8832-5d7e5c7821db.png)
