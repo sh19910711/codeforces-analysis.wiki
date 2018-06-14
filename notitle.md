@@ -23,6 +23,8 @@
 
 ![screenshot from 2018-06-14 04-47-34](https://user-images.githubusercontent.com/1015222/41374485-3cca53fe-6f8e-11e8-8832-5d7e5c7821db.png)
 
+firehose: 6, athena: 0.01
+
 #### :fish: 
 
 ```
